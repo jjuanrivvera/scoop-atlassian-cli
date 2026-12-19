@@ -1,12 +1,12 @@
 {
-    "version": "0.4.6",
+    "version": "0.4.7",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/jjuanrivvera/atlassian-cli/releases/download/v0.4.6/atlassian-cli_0.4.6_windows_amd64.zip",
+            "url": "https://github.com/jjuanrivvera/atlassian-cli/releases/download/v0.4.7/atlassian-cli_0.4.7_windows_amd64.zip",
             "bin": [
                 "atlassian.exe"
             ],
-            "hash": "90edd3389b0e2638707137efd1d3dd53c5aae6191f2cb0df9d51ca15c0d56526"
+            "hash": "2042f486a1762599e0bb07febdcdae79d3ccba764e22613fc852bc2070142acf"
         }
     },
     "homepage": "https://github.com/jjuanrivvera/atlassian-cli",
